@@ -1,0 +1,8 @@
+*.db
+*.db-*
+*.sqlite*
+__pycache__/
+*.py[cod]
+.venv/
+.idea/
+.vscode/
